@@ -1,0 +1,5 @@
+{
+  "name": "Minimalist ToDo",
+  "description": "効率性を重視して設計された、シンプルで拡張可能なToDoアプリ。クリーンなUI、ローカル保存、将来的なバックエンド統合を見据えたモジュール構造が特徴です。",
+  "requestFramePermissions": []
+}
